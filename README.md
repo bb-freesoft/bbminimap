@@ -5,8 +5,7 @@
 - 小さい画面で余計な情報を表示させずに、片手操作で経路調べたりするのを想定しています
 
 ## ダウンロード
-以下のページから最新の `.zip` ファイルをダウンロードしてください。  
-👉 [最新版をダウンロード（Releasesページへ）](https://github.com/bb-freesoft/bbminimap/releases/latest)
+👉 [最新版をダウンロード](https://github.com/bb-freesoft/bbminimap/releases/latest)
 
 ## 動作環境
 - Android
